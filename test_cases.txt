@@ -1,0 +1,36 @@
+Test Cases for Student Grade Calculator
+
+1. Standard Expected Inputs (Equivalence Partitioning)
+   Input: 85
+   Expected Output: Final Grade: B | Feedback: Great job! Your hard work is clearly paying off.
+   Actual Output: [Run your code and paste the exact output here]
+
+   Input: 65
+   Expected Output: Final Grade: D | Feedback: You passed! A bit more focus will help you soar.
+   Actual Output: [Run your code and paste the exact output here]
+
+2. Boundary Value Analysis (Testing the absolute edges)
+   Input: 100
+   Expected Output: Final Grade: A | Feedback: Outstanding! You've mastered this material.
+   Actual Output: [Run your code and paste the exact output here]
+
+   Input: 0
+   Expected Output: Final Grade: F | Feedback: Don't give up. Every mistake is a stepping stone to learning.
+   Actual Output: [Run your code and paste the exact output here]
+
+   Input: 89.9
+   Expected Output: Final Grade: B | Feedback: Great job! Your hard work is clearly paying off. (Testing a float just below the 'A' cutoff)
+   Actual Output: [Run your code and paste the exact output here]
+
+3. Invalid Inputs (Testing the while loop and exception handling)
+   Input: 105
+   Expected Output: Invalid range. Please enter a number between 0 and 100. (Program should ask for input again)
+   Actual Output: [Run your code and paste the exact output here]
+
+   Input: -10
+   Expected Output: Invalid range. Please enter a number between 0 and 100. (Program should ask for input again)
+   Actual Output: [Run your code and paste the exact output here]
+
+   Input: "eighty-five"
+   Expected Output: Invalid input. Please enter a numerical value. (Program should ask for input again)
+   Actual Output: [Run your code and paste the exact output here]
